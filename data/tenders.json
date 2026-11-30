@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-23T18:37:49.410536Z",
-  "total": 179,
+  "updated": "2026-11-30T19:39:00.521443Z",
+  "total": 182,
   "sources": {
     "simap": 0,
-    "dtvp": 179
+    "dtvp": 182
   },
   "tenders": [
     {
@@ -351,92 +351,6 @@
       "status": "open"
     },
     {
-      "id": "dtvp-2378fc2957",
-      "title": "Vergabeverfahren Relaunch Website",
-      "description": "Vergabeverfahren Relaunch Website",
-      "authority": "Landwirtschaftliche Rentenbank",
-      "location": "Deutschland",
-      "country": "DE",
-      "published": "",
-      "deadline": "01.12.2026",
-      "categories": [
-        "Website"
-      ],
-      "source": "dtvp",
-      "url": "https://www.dtvp.de/Center/public/company/projectForwarding.do?pid=2639364",
-      "value": null,
-      "status": "open"
-    },
-    {
-      "id": "dtvp-b61479f403",
-      "title": "Beratung Digitalisierung - Los 1 - ERP",
-      "description": "Beratung Digitalisierung - Los 1 - ERP",
-      "authority": "Studierendenwerk Münster AÖR",
-      "location": "Deutschland",
-      "country": "DE",
-      "published": "",
-      "deadline": "01.12.2026",
-      "categories": [
-        "ERP",
-        "Digitalisierung"
-      ],
-      "source": "dtvp",
-      "url": "https://www.dtvp.de/Center/public/company/projectForwarding.do?pid=2640323",
-      "value": null,
-      "status": "open"
-    },
-    {
-      "id": "dtvp-cdf9d56f38",
-      "title": "Rahmenvereinbarung für Unterstützungsleistungen CRM",
-      "description": "Rahmenvereinbarung für Unterstützungsleistungen CRM",
-      "authority": "gematik GmbH",
-      "location": "Deutschland",
-      "country": "DE",
-      "published": "",
-      "deadline": "01.12.2026",
-      "categories": [
-        "CRM"
-      ],
-      "source": "dtvp",
-      "url": "https://www.dtvp.de/Center/public/company/projectForwarding.do?pid=2633252",
-      "value": null,
-      "status": "open"
-    },
-    {
-      "id": "dtvp-7d7a2944f1",
-      "title": "Website für das Projekt Standortmanagement Gewerbegebiet Storkower Straße",
-      "description": "Website für das Projekt Standortmanagement Gewerbegebiet Storkower Straße",
-      "authority": "Zentrale Vergabestelle",
-      "location": "Deutschland",
-      "country": "DE",
-      "published": "",
-      "deadline": "01.12.2026",
-      "categories": [
-        "Website"
-      ],
-      "source": "dtvp",
-      "url": "https://www.dtvp.de/Center/secured/company/projectForwarding.do?pid=2651717",
-      "value": null,
-      "status": "open"
-    },
-    {
-      "id": "dtvp-8c03f2b443",
-      "title": "Ausschreibung über den Betrieb, Hosting und Weiterentwicklung der Website www.kkh.de inklusive Migration auf ein zukunftsfähiges CMS-System",
-      "description": "Ausschreibung über den Betrieb, Hosting und Weiterentwicklung der Website www.kkh.de inklusive Migration auf ein zukunftsfähiges CMS-System",
-      "authority": "Kaufmännische Krankenkasse - KKH",
-      "location": "Deutschland",
-      "country": "DE",
-      "published": "",
-      "deadline": "03.12.2026",
-      "categories": [
-        "Website"
-      ],
-      "source": "dtvp",
-      "url": "https://www.dtvp.de/Center/public/company/projectForwarding.do?pid=2633302",
-      "value": null,
-      "status": "open"
-    },
-    {
       "id": "dtvp-e5c5a73573",
       "title": "Ausschreibung Leadagentur für das Landesmarketing Thüringens, verantwortet durch die Thüringer Staatskanzlei (TSK)",
       "description": "Ausschreibung Leadagentur für das Landesmarketing Thüringens, verantwortet durch die Thüringer Staatskanzlei (TSK)",
@@ -539,6 +453,23 @@
       "status": "open"
     },
     {
+      "id": "dtvp-cdf9d56f38",
+      "title": "Rahmenvereinbarung für Unterstützungsleistungen CRM",
+      "description": "Rahmenvereinbarung für Unterstützungsleistungen CRM",
+      "authority": "gematik GmbH",
+      "location": "Deutschland",
+      "country": "DE",
+      "published": "",
+      "deadline": "11.12.2026",
+      "categories": [
+        "CRM"
+      ],
+      "source": "dtvp",
+      "url": "https://www.dtvp.de/Center/public/company/projectForwarding.do?pid=2633252",
+      "value": null,
+      "status": "open"
+    },
+    {
       "id": "dtvp-e6cbdcbaa8",
       "title": "ERP Lösung- Los BI",
       "description": "ERP Lösung- Los BI",
@@ -552,6 +483,40 @@
       ],
       "source": "dtvp",
       "url": "https://www.dtvp.de/Center/secured/company/projectForwarding.do?pid=2650524",
+      "value": null,
+      "status": "open"
+    },
+    {
+      "id": "dtvp-6fed522771",
+      "title": "KICS-ZERT-2 AP4 Softwareentwicklung und -wartung",
+      "description": "KICS-ZERT-2 AP4 Softwareentwicklung und -wartung",
+      "authority": "Leibniz-Zentrum für Agrarlandschaftsforschung (ZALF) e.V.",
+      "location": "Deutschland",
+      "country": "DE",
+      "published": "",
+      "deadline": "11.12.2026",
+      "categories": [
+        "Digitalisierung"
+      ],
+      "source": "dtvp",
+      "url": "https://www.dtvp.de/Center/secured/company/projectForwarding.do?pid=2661048",
+      "value": null,
+      "status": "open"
+    },
+    {
+      "id": "dtvp-220244f00a",
+      "title": "Agenturleistungen für Werbemaßnahmen und den Betrieb und die Pflege von Internetauftritten bei der MBW",
+      "description": "Agenturleistungen für Werbemaßnahmen und den Betrieb und die Pflege von Internetauftritten bei der MBW",
+      "authority": "Land Baden-Württemberg vertreten durch die MBW Marketing- und Absatzförderungsgesellschaft für Agrar- und Forstprodukte aus Baden-Württemberg mbH",
+      "location": "Deutschland",
+      "country": "DE",
+      "published": "",
+      "deadline": "12.01.2027",
+      "categories": [
+        "Website"
+      ],
+      "source": "dtvp",
+      "url": "https://www.dtvp.de/Center/secured/company/projectForwarding.do?pid=2660341",
       "value": null,
       "status": "open"
     },
@@ -710,6 +675,23 @@
       "status": "open"
     },
     {
+      "id": "dtvp-a23f0ddfea",
+      "title": "10034893-Development and Implementation of a Website and integrated Content Management System",
+      "description": "10034893-Development and Implementation of a Website and integrated Content Management System",
+      "authority": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+      "location": "Deutschland",
+      "country": "DE",
+      "published": "",
+      "deadline": "29.12.2026",
+      "categories": [
+        "Website"
+      ],
+      "source": "dtvp",
+      "url": "https://www.dtvp.de/Center/public/company/projectForwarding.do?pid=2660518",
+      "value": null,
+      "status": "open"
+    },
+    {
       "id": "dtvp-fe48f6eca8",
       "title": "DL20230719-018100: Ausgeschrieben wird ein dynamisches Beschaffungssystem gemäß §§ 22 bis 24 VgV für diverse Tätigkeiten aus dem IT-Dienstleistungs- und Projektumfeld, die der Unterstützung des Schulrechenzentrums im IT-DLZ dienen.\n\nDas dynamische Be",
       "description": "DL20230719-018100: Ausgeschrieben wird ein dynamisches Beschaffungssystem gemäß §§ 22 bis 24 VgV für diverse Tätigkeiten aus dem IT-Dienstleistungs- und Projektumfeld, die der Unterstützung des Schulrechenzentrums im IT-DLZ dienen.\n\nDas dynamische Besc...",
@@ -842,6 +824,58 @@
       ],
       "source": "dtvp",
       "url": "https://www.dtvp.de/Center/secured/company/projectForwarding.do?pid=2575067",
+      "value": null,
+      "status": "closing"
+    },
+    {
+      "id": "dtvp-2378fc2957",
+      "title": "Vergabeverfahren Relaunch Website",
+      "description": "Vergabeverfahren Relaunch Website",
+      "authority": "Landwirtschaftliche Rentenbank",
+      "location": "Deutschland",
+      "country": "DE",
+      "published": "",
+      "deadline": "01.12.2026",
+      "categories": [
+        "Website"
+      ],
+      "source": "dtvp",
+      "url": "https://www.dtvp.de/Center/public/company/projectForwarding.do?pid=2639364",
+      "value": null,
+      "status": "closing"
+    },
+    {
+      "id": "dtvp-b61479f403",
+      "title": "Beratung Digitalisierung - Los 1 - ERP",
+      "description": "Beratung Digitalisierung - Los 1 - ERP",
+      "authority": "Studierendenwerk Münster AÖR",
+      "location": "Deutschland",
+      "country": "DE",
+      "published": "",
+      "deadline": "01.12.2026",
+      "categories": [
+        "ERP",
+        "Digitalisierung"
+      ],
+      "source": "dtvp",
+      "url": "https://www.dtvp.de/Center/public/company/projectForwarding.do?pid=2640323",
+      "value": null,
+      "status": "closing"
+    },
+    {
+      "id": "dtvp-7d7a2944f1",
+      "title": "Website für das Projekt Standortmanagement Gewerbegebiet Storkower Straße",
+      "description": "Website für das Projekt Standortmanagement Gewerbegebiet Storkower Straße",
+      "authority": "Zentrale Vergabestelle",
+      "location": "Deutschland",
+      "country": "DE",
+      "published": "",
+      "deadline": "01.12.2026",
+      "categories": [
+        "Website"
+      ],
+      "source": "dtvp",
+      "url": "https://www.dtvp.de/Center/secured/company/projectForwarding.do?pid=2651717",
       "value": null,
       "status": "closing"
     },
@@ -1013,6 +1047,23 @@
       ],
       "source": "dtvp",
       "url": "https://www.dtvp.de/Center/public/company/projectForwarding.do?pid=2541390",
+      "value": null,
+      "status": "closing"
+    },
+    {
+      "id": "dtvp-8c03f2b443",
+      "title": "Ausschreibung über den Betrieb, Hosting und Weiterentwicklung der Website www.kkh.de inklusive Migration auf ein zukunftsfähiges CMS-System",
+      "description": "Ausschreibung über den Betrieb, Hosting und Weiterentwicklung der Website www.kkh.de inklusive Migration auf ein zukunftsfähiges CMS-System",
+      "authority": "Kaufmännische Krankenkasse - KKH",
+      "location": "Deutschland",
+      "country": "DE",
+      "published": "",
+      "deadline": "03.12.2026",
+      "categories": [
+        "Website"
+      ],
+      "source": "dtvp",
+      "url": "https://www.dtvp.de/Center/public/company/projectForwarding.do?pid=2633302",
       "value": null,
       "status": "closing"
     },
